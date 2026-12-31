@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # <App Name>
 
 > **Chest No:** `<Chest Number>`  
@@ -165,3 +166,7 @@ Copy the generated APK from `Source-Code/build/app/outputs/flutter-apk/app-relea
 
 Every milestone is tracked using a two-commit progression workflow.  
 View the full history in [CHANGELOG.md](CHANGELOG.md).
+=======
+# Classora-App
+ Residents may struggle to coordinate or find reliable information about community class registration in their neighbourhood. This app provides a shared place to record details, connect people, and follow up on community needs.
+>>>>>>> 1188845f5de010018883234126deb31e4220afd5
